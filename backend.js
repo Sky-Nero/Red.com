@@ -1,7 +1,7 @@
 /* Conexión con Supabase. Reemplaza la plataforma de Claude cuando la página está en GitHub.
    Cambia SUPABASE_URL y SUPABASE_ANON_KEY por los de tu proyecto (Project Settings > API). */
 (function(){
-  const SUPABASE_URL='https://TU-PROYECTO.supabase.co';
+  const SUPABASE_URL='https://knlpgedqckmazzbfxdjx.supabase.co';
   const SUPABASE_ANON_KEY='sb_publishable_8oXhMqC2lUFqW2ZZj-76LQ_yiCoR6dD';
   const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
   const T='kv';
